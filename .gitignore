@@ -1,0 +1,20 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.log
+
+# 密钥
+.env
+.env.*
+!.env.example
+
+# 个人数据：真实照片不进仓库（App 本机会优先读取 app/public/demo/private/）
+/photos/
+app/public/demo/private/
+
+# 系统与工具
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.planning/
